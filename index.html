@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defensa Digital | CCH Vallejo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="cyber-background">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <div class="app-container">
+        <nav class="side-nav">
+            <div class="nav-brand">
+                <i class="fas fa-shield-halved brand-icon floating-anim"></i>
+                <div>
+                    <h2>CCH Vallejo</h2>
+                    <p class="neon-text">Educación Digital</p>
+                </div>
+            </div>
+            
+            <div class="nav-progress-container">
+                <div class="nav-progress-bar" id="app-progress"></div>
+            </div>
+
+            <ul class="menu-list">
+                <li class="menu-item active" data-target="intro"><i class="fas fa-globe"></i> <span>1. Contexto</span></li>
+                <li class="menu-item" data-target="ciberacoso"><i class="fas fa-users-slash"></i> <span>2. Ciberacoso</span></li>
+                <li class="menu-item" data-target="grooming"><i class="fas fa-user-ninja"></i> <span>3. Grooming</span></li>
+                <li class="menu-item" data-target="fraude"><i class="fas fa-link"></i> <span>4. Fraude Digital</span></li>
+                <li class="menu-item" data-target="sextorsion"><i class="fas fa-gavel"></i> <span>5. Sextorsión</span></li>
+                <li class="menu-item" data-target="huella"><i class="fas fa-shoe-prints"></i> <span>6. Huella Digital</span></li>
+                <li class="menu-item" data-target="blindaje"><i class="fas fa-mobile-alt"></i> <span>7. Blindaje Táctico</span></li>
+                <li class="menu-item" data-target="emergencia"><i class="fas fa-medkit"></i> <span>8. Protocolos</span></li>
+            </ul>
+        </nav>
+
+        <main class="main-stage">
+            
+            <section class="slide active" data-section="intro">
+                <div class="slide-content text-center">
+                    <div class="glow-icon pulse-fast"><i class="fas fa-network-wired"></i></div>
+                    <h1 class="hero-title">Estrategias de <span class="text-cyan">Seguridad Digital</span></h1>
+                    <p class="hero-subtitle">Identifica la amenaza. Protege tu información. Defiende tu espacio.</p>
+                    <p class="body-text mx-auto mt-2" style="max-width: 800px;">El dispositivo que utilizamos a diario resguarda nuestra identidad, nuestras relaciones interpersonales y nuestra privacidad. El objetivo de esta sesión no es limitar su uso, sino proporcionarles herramientas técnicas y analíticas de nivel profesional para que naveguen con total seguridad y control.</p>
+                    <button class="btn-neon mt-3 pulse-border" onclick="nextSlide()">Iniciar Protocolo <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <section class="slide" data-section="intro">
+                <div class="slide-content">
+                    <div class="module-tag cyan">Diagnóstico</div>
+                    <h2 class="section-title">La Doble Realidad</h2>
+                    <div class="grid-2 mt-2">
+                        <div class="info-card bg-glass">
+                            <h3 class="text-cyan"><i class="fas fa-vr-cardboard"></i> Dos mundos conectados</h3>
+                            <p class="body-text">Vivimos simultáneamente en el mundo físico y en el entorno digital. El internet es hoy su principal centro de interacción social y académica. Las situaciones que ocurren a través de la pantalla tienen un impacto psicológico y social completamente real.</p>
+                        </div>
+                        <div class="info-card border-top-pink bg-glass">
+                            <h3 class="text-pink"><i class="fas fa-chart-line"></i> Exposición Constante</h3>
+                            <p class="body-text">El promedio de conexión es de <strong>5 a 9 horas diarias</strong>. Minimizar los riesgos creyendo que "es solo internet" es un error táctico. A mayor tiempo de exposición, mayor es la necesidad de establecer barreras de seguridad sólidas.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="intro">
+                <div class="slide-content text-center">
+                    <div class="module-tag orange neon-pulse">Participación Grupal</div>
+                    <h2 class="section-title"><i class="fas fa-hand-paper text-orange floating-anim"></i> Diagnóstico de Vulnerabilidad</h2>
+                    <p class="body-text mb-2"><strong>Instrucción para el grupo:</strong> Levanten la mano y manténganla arriba si alguna vez han cometido alguna de estas acciones. Se requiere total honestidad analítica.</p>
+                    
+                    <div class="icebreaker-grid mt-2 text-left">
+                        <div class="ice-card" onclick="this.classList.toggle('revealed')">
+                            <div class="ice-front"><i class="fas fa-key text-cyan icon-large mb-1"></i><br>Análisis 1</div>
+                            <div class="ice-back text-cyan">¿Han utilizado la misma contraseña básica para sus redes sociales y su correo institucional?</div>
+                        </div>
+                        <div class="ice-card" onclick="this.classList.toggle('revealed')">
+                            <div class="ice-front"><i class="fas fa-user-plus text-pink icon-large mb-1"></i><br>Análisis 2</div>
+                            <div class="ice-back text-pink">¿Han aceptado solicitudes de amistad o jugado en línea con personas que jamás han visto físicamente?</div>
+                        </div>
+                        <div class="ice-card" onclick="this.classList.toggle('revealed')">
+                            <div class="ice-front"><i class="fas fa-images text-purple icon-large mb-1"></i><br>Análisis 3</div>
+                            <div class="ice-back text-purple">¿Han reenviado fotografías privadas o capturas de pantalla de conversaciones ajenas sin autorización?</div>
+                        </div>
+                        <div class="ice-card" onclick="this.classList.toggle('revealed')">
+                            <div class="ice-front"><i class="fas fa-wifi text-orange icon-large mb-1"></i><br>Análisis 4</div>
+                            <div class="ice-back text-orange">¿Se han conectado a redes Wi-Fi públicas gratuitas para ingresar a sus cuentas bancarias o redes sociales?</div>
+                        </div>
+                        <div class="ice-card" onclick="this.classList.toggle('revealed')">
+                            <div class="ice-front"><i class="fas fa-door-open text-green icon-large mb-1"></i><br>Análisis 5</div>
+                            <div class="ice-back text-green">¿Alguna vez olvidaron cerrar su sesión de correo o red social en una computadora compartida de la escuela?</div>
+                        </div>
+                        <div class="ice-card" onclick="this.classList.toggle('revealed')">
+                            <div class="ice-front"><i class="fas fa-camera text-red icon-large mb-1"></i><br>Análisis 6</div>
+                            <div class="ice-back text-red">¿Consideran que tener un perfil en modo "Privado" impide por completo que alguien tome captura de su contenido?</div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card mt-3 bg-glass border-top-cyan text-center">
+                        <h3><i class="fas fa-microscope text-cyan pulse-fast"></i> Veredicto del Diagnóstico</h3>
+                        <p class="body-text">Si levantaron la mano, su información presenta vulnerabilidades. Los ciberdelincuentes no necesitan intervenir servidores complejos; se aprovechan exactamente de estas prácticas cotidianas para comprometer su seguridad. Hoy aprenderemos a corregirlo.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="ciberacoso">
+                <div class="slide-content">
+                    <div class="module-tag cyan">Anatomía del Riesgo</div>
+                    <h2 class="section-title">Ciberacoso (Ciberbullying)</h2>
+                    <p class="body-text">Es la agresión sistemática, repetitiva y deliberada mediante la tecnología. Su impacto psicológico es severo porque el contenido puede permanecer en internet indefinidamente y alcanzar a la comunidad en segundos. Las principales tácticas operativas son:</p>
+                    
+                    <div class="grid-2 mt-2">
+                        <button class="cyber-btn-large border-glow-cyan" onclick="openModal('modal-doxing')">
+                            <i class="fas fa-id-badge text-cyan floating-anim"></i> Doxing
+                            <span class="btn-subtitle">Filtración de Datos</span>
+                        </button>
+                        <button class="cyber-btn-large border-glow-pink" onclick="openModal('modal-fraping')">
+                            <i class="fas fa-mask text-pink floating-anim"></i> Fraping
+                            <span class="btn-subtitle">Suplantación de Identidad</span>
+                        </button>
+                        <button class="cyber-btn-large border-glow-purple" onclick="openModal('modal-exclusion')">
+                            <i class="fas fa-user-slash text-purple floating-anim"></i> Exclusión Digital
+                            <span class="btn-subtitle">Aislamiento Social</span>
+                        </button>
+                        <button class="cyber-btn-large border-glow-orange" onclick="openModal('modal-flaming')">
+                            <i class="fas fa-fire text-orange floating-anim"></i> Flaming
+                            <span class="btn-subtitle">Hostigamiento Directo</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="ciberacoso">
+                <div class="slide-content">
+                    <div class="module-tag cyan neon-pulse">Dinámica: Debate en Sala</div>
+                    <h2 class="section-title"><i class="fas fa-users text-cyan"></i> Tribunal Estudiantil</h2>
+                    <p class="body-text"><strong>Instrucción:</strong> Analicen el siguiente caso proyectado. Debatan sus posturas y voten levantando la mano. El presentador seleccionará la opción dictaminada por la mayoría.</p>
+                    
+                    <div class="simulator-box mt-2">
+                        <div class="scenario">
+                            <i class="fas fa-quote-left text-pink"></i>
+                            <p>"Alguien creó una cuenta anónima en una red social, subió una fotografía editada mía para burlarse y etiquetó a estudiantes de varios grupos. En los comentarios, publicaron la dirección exacta de mi casa y las rutas de transporte que tomo."</p>
+                        </div>
+                        <h4 class="mt-2 text-white text-center" style="font-size: 1.3rem;">¿Qué táctica de alto riesgo están utilizando contra el alumno?</h4>
+                        <div class="options-grid mt-2">
+                            <button class="btn-option" onclick="checkSim(this, false, 'Evaluación Incorrecta. El Flaming consiste en enviar mensajes de odio directamente a la cuenta de la víctima, pero aquí el riesgo principal es la exposición de datos físicos.')">Flaming (Mensajes de odio)</button>
+                            <button class="btn-option" onclick="checkSim(this, true, '¡Veredicto Preciso! Al publicar la dirección y rutas de transporte, cometieron DOXING. Esta es la táctica más peligrosa porque traslada el riesgo digital directamente a la integridad física del estudiante.')">Doxing (Filtración de datos)</button>
+                            <button class="btn-option" onclick="checkSim(this, false, 'Evaluación Incorrecta. El Fraping consiste en robar o acceder a la cuenta de la víctima para hacerse pasar por ella. En este caso, el agresor creó una cuenta externa.')">Fraping (Suplantación)</button>
+                        </div>
+                        <div class="sim-feedback hidden mt-2 text-center"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="grooming">
+                <div class="slide-content">
+                    <div class="module-tag pink">Prevención Estratégica</div>
+                    <h2 class="section-title">Grooming: Perfil del Depredador</h2>
+                    <p class="body-text">El Grooming es un proceso estructurado de manipulación psicológica. Personas adultas crean perfiles falsos en videojuegos y redes para ganar la confianza de los adolescentes. Su objetivo es generar un vínculo para posteriormente exigir material íntimo. Consta de 4 fases:</p>
+                    
+                    <div class="timeline-modern mt-2">
+                        <div class="time-item">
+                            <div class="time-dot bg-cyan"><i class="fas fa-search"></i></div>
+                            <div class="time-content">
+                                <h3 class="text-cyan">1. Acercamiento e Igualación</h3>
+                                <p class="body-text">Estudian sus intereses. Se acercan fingiendo tener la misma edad y los mismos gustos en videojuegos o música para generar simpatía inmediata.</p>
+                            </div>
+                        </div>
+                        <div class="time-item">
+                            <div class="time-dot bg-purple"><i class="fas fa-heartbeat"></i></div>
+                            <div class="time-content">
+                                <h3 class="text-purple">2. Falsa Contención Emocional</h3>
+                                <p class="body-text">Aprovechan momentos de vulnerabilidad, estrés escolar o conflictos familiares para posicionarse como "las únicas personas que los comprenden".</p>
+                            </div>
+                        </div>
+                        <div class="time-item">
+                            <div class="time-dot bg-orange"><i class="fas fa-lock"></i></div>
+                            <div class="time-content">
+                                <h3 class="text-orange">3. Aislamiento Táctico</h3>
+                                <p class="body-text">Solicitan migrar la conversación a plataformas de mensajería privada y exigen que la amistad se mantenga en absoluto secreto frente a familiares o amigos.</p>
+                            </div>
+                        </div>
+                        <div class="time-item">
+                            <div class="time-dot bg-pink"><i class="fas fa-camera"></i></div>
+                            <div class="time-content">
+                                <h3 class="text-pink">4. Soborno y Petición</h3>
+                                <p class="body-text">Ofrecen regalos virtuales (monedas de juegos) para generar una deuda moral. Posteriormente, exigen fotografías íntimas. Si hay negativa, inician el chantaje.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="grooming">
+                <div class="slide-content">
+                    <div class="module-tag pink neon-pulse">Dinámica Interactiva</div>
+                    <h2 class="section-title"><i class="fas fa-search-plus text-pink"></i> Escáner de Conversación</h2>
+                    <p class="body-text"><strong>Instrucción:</strong> Analizaremos esta conversación simulada. Cuando detecten un mensaje que represente una táctica de manipulación (Red Flag), indíquenlo para que el presentador revele la evaluación del sistema.</p>
+                    
+                    <div class="chat-app mt-2" id="grooming-chat">
+                        <div class="chat-bubble received">¡Excelente estrategia la que armamos en esta partida!</div>
+                        <div class="chat-bubble sent">¡Gracias! Llevo tiempo intentando pasar este nivel.</div>
+                        <div class="chat-bubble received interactive" onclick="checkChat(this, true, 'ALERTA TÁCTICA 1 (Igualación de Edad): El depredador siempre intentará convencerlos de que tiene su misma edad para que bajen sus defensas y lo perciban como un igual.')">Suenas muy joven por el micrófono. Yo tengo 16, ¿tú qué edad tienes?</div>
+                        <div class="chat-bubble sent">Tengo 15. Apenas estoy cursando el bachillerato.</div>
+                        <div class="chat-bubble received">Comprendo. Oye, te noté un poco tenso durante el juego, ¿todo en orden por allá?</div>
+                        <div class="chat-bubble sent">Sí, solo un desacuerdo con mis profesores, me dejaron demasiada carga.</div>
+                        <div class="chat-bubble received interactive" onclick="checkChat(this, true, 'ALERTA TÁCTICA 2 (Aislamiento y Secreto): Utilizar el estrés para generar empatía y luego exigir migrar a un canal privado que debe ser un SECRETO. Su objetivo es alejarlos de personas que puedan protegerlos.')">Es muy pesado, te entiendo, los adultos nunca comprenden nuestra presión. Pásame tu número para platicar mejor, pero que sea un secreto de nuestro equipo, ¿de acuerdo?</div>
+                        <div class="chat-bubble sent">La verdad es que prefiero no compartir mi número con personas que no conozco.</div>
+                        <div class="chat-bubble received interactive" onclick="checkChat(this, true, 'ALERTA TÁCTICA 3 (Soborno Moral): Ningún desconocido ofrece recursos económicos de forma desinteresada. Buscan generar una deuda psicológica para posteriormente exigir fotografías o favores.')">Vamos, ¿no confías en mí? Es más, te deposito fondos para que actualices tu cuenta de juegos, solo pásame el número para enviarte el comprobante de transferencia.</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="fraude">
+                <div class="slide-content">
+                    <div class="module-tag purple">Robo de Identidad</div>
+                    <h2 class="section-title">Phishing y Fraude Digital</h2>
+                    <p class="body-text">El fraude digital engloba estafas como la supuesta venta de boletos o productos donde el vendedor desaparece tras recibir el pago. Por otro lado, el <strong>Robo de Identidad (Phishing)</strong> ocurre cuando se apropian de sus cuentas para cometer estafas en su nombre. Los atacantes no vulneran servidores; manipulan emociones (miedo o urgencia) para que ustedes mismos entreguen sus contraseñas.</p>
+                </div>
+            </section>
+
+            <section class="slide" data-section="fraude">
+                <div class="slide-content">
+                    <h2 class="section-title"><i class="fas fa-spider text-purple"></i> Autopsia de un Fraude</h2>
+                    <p class="body-text text-center"><strong>Dinámica:</strong> Observen este mensaje de texto (SMS). Identifiquen los tres errores de seguridad que confirman que es un enlace malicioso diseñado para robar sus credenciales.</p>
+                    
+                    <div class="simulator-box mt-2 text-center">
+                        <div class="fake-email text-left mx-auto">
+                            <div class="email-head">
+                                <strong>Nuevo SMS Recibido</strong><br>
+                                Remitente: <span class="click-target" onclick="checkPhishing(this, 'remitente')">+52 55 1234 5678</span>
+                            </div>
+                            <div class="email-body">
+                                <p><span class="click-target" onclick="checkPhishing(this, 'urgencia')">¡ALERTA URGENTE: SUSPENSIÓN DE CUENTA!</span></p>
+                                <p class="body-text text-dark">Equipo de Soporte Técnico: Hemos detectado un acceso no autorizado a tu perfil desde una ubicación internacional. Si no verificas tu identidad en los próximos 15 minutos, tu cuenta será eliminada permanentemente y perderás tu información.</p>
+                                <p class="text-center mt-2 mb-2">
+                                    <span class="click-target btn-fake" onclick="checkPhishing(this, 'link')">Verificar aquí: www.instargam-soporte-login.com</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div id="phish-feedback" class="sim-feedback hidden mt-2 text-left mx-auto" style="max-width: 600px;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="sextorsion">
+                <div class="slide-content">
+                    <div class="module-tag red">Marco Legal y Prevención</div>
+                    <h2 class="section-title">Sextorsión y Ley Olimpia</h2>
+                    <p class="body-text">Es fundamental comprender la diferencia entre una práctica derivada de la confianza y un delito tipificado por la ley mexicana.</p>
+                    
+                    <div class="grid-2 mt-2">
+                        <div class="info-card border-top-cyan scrollable-card">
+                            <h3><i class="fas fa-camera text-cyan"></i> El Sexting (Práctica)</h3>
+                            <p class="body-text">Consiste en el envío voluntario y consensuado de fotografías o videos de índole íntima. La sexualidad es una decisión personal.</p>
+                            <p class="body-text mt-1 text-cyan"><strong>El Riesgo Operativo:</strong> Al momento de presionar "Enviar", se pierde el control definitivo del archivo. Las capturas de pantalla, el robo de dispositivos o la ruptura de la confianza pueden derivar en la exposición de su privacidad ante terceros.</p>
+                        </div>
+                        <div class="info-card border-top-red scrollable-card">
+                            <h3><i class="fas fa-gavel text-red"></i> La Sextorsión (Delito)</h3>
+                            <p class="body-text">Ocurre cuando alguien condiciona, amenaza o exige beneficios (económicos o de otra índole) a cambio de no publicar imágenes íntimas. <strong>La Ley Olimpia</strong> tipifica esto, así como el compartir material íntimo sin consentimiento, como Violencia Digital, un delito grave.</p>
+                            <div class="mini-alert bg-red-light mt-1">
+                                <strong>Responsabilidad en la Adolescencia:</strong> Conforme al Sistema Integral de Justicia Penal para Adolescentes en México, los menores entre 12 y 17 años que compartan o difundan este material sí asumen responsabilidad legal con medidas sancionatorias severas.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="sextorsion">
+                <div class="slide-content">
+                    <div class="module-tag red neon-pulse">Simulación de Crisis</div>
+                    <h2 class="section-title"><i class="fas fa-sitemap text-red"></i> Elige el Protocolo Correcto</h2>
+                    <p class="body-text"><strong>Escenario Crítico:</strong> Una cuenta anónima te envía una captura de pantalla tuya y amenaza: <em>"Tienes 20 minutos para transferir $2,000 pesos o enviaré esta fotografía a tus familiares y grupos escolares"</em>.</p>
+                    <h3 class="text-white mt-2 text-center pulse-border" style="padding: 1.5rem; background: rgba(0,0,0,0.5); border-radius: 12px; font-size: 1.5rem;">El grupo debe debatir: ¿Qué decisión táctica tomarán?</h3>
+                    
+                    <div class="grid-2 mt-2">
+                        <button class="btn-card hover-red" onclick="checkDecision(this, false, '¡RESULTADO CATASTRÓFICO! Al acceder a la extorsión y transferir fondos, le han demostrado al agresor que la amenaza es efectiva. El archivo no será eliminado; la exigencia económica o de más material continuará y escalará. Ceder a la extorsión financia el delito.')">
+                            <strong>A) Negociación y Transferencia</strong><br><br>Conseguir los fondos rápidamente y depositarlos para evitar la exposición social, confiando en que el agresor eliminará la fotografía.
+                        </button>
+                        <button class="btn-card hover-green" onclick="checkDecision(this, true, '¡PROTOCOLO SEGURO ACTIVADO! Ignorar el mensaje neutraliza su poder de manipulación. Tomar capturas asegura la evidencia legal requerida por el Ministerio Público. Desactivar las redes impide que el agresor extraiga su lista de contactos. La intervención de un adulto permite activar a la Policía Cibernética.')">
+                            <strong>B) Bloqueo y Contención Institucional</strong><br><br>No emitir respuesta. Realizar capturas de pantalla de la amenaza, desactivar temporalmente las redes sociales y solicitar intervención urgente de un adulto de confianza.
+                        </button>
+                    </div>
+                    <div id="decision-feedback" class="sim-feedback hidden mt-2"></div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="huella">
+                <div class="slide-content text-center">
+                    <div class="module-tag cyan neon-pulse">Análisis de Inteligencia</div>
+                    <h2 class="section-title"><i class="fas fa-search-location text-cyan floating-anim"></i> CSI Digital: Auditoría de Huella</h2>
+                    <p class="body-text">El "Ego-Surfing" es la práctica de buscar su propio nombre en internet para auditar qué información pública existe sobre ustedes. Las empresas e instituciones educativas revisan estos datos. Además, fotografías aparentemente inofensivas pueden filtrar datos críticos.</p>
+                    <p class="body-text text-white mt-1"><strong>Dinámica:</strong> Analicen la fotografía proyectada. Tienen 60 segundos para identificar visualmente 3 elementos que exponen la seguridad personal del estudiante. Indíquenlos para marcarlos en el sistema.</p>
+                    
+                    <div class="csi-container mx-auto mt-2">
+                        <div class="csi-image">
+                            <div class="hotspot" style="top: 75%; left: 25%;" onclick="revealHotspot(this, '¡Vulnerabilidad de Identidad! Fotografiar credenciales o identificaciones oficiales expone nombre completo, matrícula y firmas. Datos suficientes para cometer fraude o robo de identidad.')">
+                                <div class="hotspot-pulse"></div>
+                            </div>
+                            <div class="hotspot" style="top: 45%; left: 55%;" onclick="revealHotspot(this, '¡Ubicación de Rutina! Exhibir logotipos o uniformes institucionales revela exactamente a qué plantel asiste la persona y permite deducir sus horarios de entrada y salida.')">
+                                <div class="hotspot-pulse"></div>
+                            </div>
+                            <div class="hotspot" style="top: 25%; left: 75%;" onclick="revealHotspot(this, '¡Geolocalización Física! Mostrar perspectivas por la ventana, nombres de calles o negocios locales facilita el rastreo geográfico preciso del domicilio (Stalking).')">
+                                <div class="hotspot-pulse"></div>
+                            </div>
+                            
+                            <div class="csi-graphic">
+                                <i class="fas fa-user-graduate" style="font-size: 9rem; color: #333;"></i>
+                                <div class="csi-detail" style="top:20px; right:20px;">Av. 100 Metros</div>
+                                <div class="csi-detail" style="bottom:20px; left:20px; border:2px solid #555;">ID: ALUMNO CCH - FIRMA</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="csi-feedback" class="sim-feedback hidden mt-2 text-left mx-auto" style="max-width: 850px;"></div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="blindaje">
+                <div class="slide-content">
+                    <div class="module-tag green">Taller Simultáneo</div>
+                    <h2 class="section-title"><i class="fas fa-mobile-alt text-green floating-anim"></i> Configuración Táctica en Vivo</h2>
+                    <p class="body-text text-center"><strong>Instrucción Práctica:</strong> Tomen sus dispositivos móviles en este momento. Los configuraremos en vivo para establecer las barreras técnicas de seguridad. El primero en llegar a la pantalla correcta, levante la mano.</p>
+                    
+                    <div class="grid-3 mt-3">
+                        <div class="info-card border-top-cyan text-center bg-glass">
+                            <i class="fab fa-whatsapp glow-icon text-cyan" style="font-size: 3.5rem;"></i>
+                            <h3 class="mt-1">Verificación (2FA)</h3>
+                            <p class="body-text" style="font-size: 1rem;">Protege contra clonación de cuenta. Crea un PIN inquebrantable.</p>
+                            <p class="text-cyan font-weight-bold mt-1" style="font-size: 1.1rem;">Ajustes > Cuenta > Verificación en dos pasos.</p>
+                        </div>
+                        <div class="info-card border-top-pink text-center bg-glass">
+                            <i class="fab fa-instagram glow-icon text-pink" style="font-size: 3.5rem;"></i>
+                            <h3 class="mt-1">Control de Acceso</h3>
+                            <p class="body-text" style="font-size: 1rem;">Restringe el acceso a fotografías solo a personas conocidas físicamente.</p>
+                            <p class="text-pink font-weight-bold mt-1" style="font-size: 1.1rem;">Configuración > Privacidad > Cuenta Privada.</p>
+                        </div>
+                        <div class="info-card border-top-purple text-center bg-glass">
+                            <i class="fas fa-map-marker-slash glow-icon text-purple" style="font-size: 3.5rem;"></i>
+                            <h3 class="mt-1">Modo Fantasma</h3>
+                            <p class="body-text" style="font-size: 1rem;">Impide que terceros rastreen su ubicación geográfica en tiempo real.</p>
+                            <p class="text-purple font-weight-bold mt-1" style="font-size: 1.1rem;">Snapchat: Ajustes > Modo Fantasma.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="blindaje">
+                <div class="slide-content">
+                    <h2 class="section-title"><i class="fas fa-shield-alt text-cyan"></i> Protección de Sistemas Operativos</h2>
+                    <p class="body-text">El blindaje avanzado requiere asegurar el equipo físico contra robo o instalación de software espía (malware).</p>
+                    
+                    <div class="grid-2 mt-2">
+                        <div class="info-card border-top-cyan bg-glass">
+                            <h3 class="text-cyan"><i class="fab fa-apple"></i> Protocolo Apple (iOS)</h3>
+                            <ul class="clean-list mt-1">
+                                <li><strong>Buscar mi iPhone:</strong> Garantizar que esté "Encendido". Permite formatear y borrar el dispositivo remotamente en caso de robo físico.</li>
+                                <li><strong>Comprobación de Seguridad:</strong> <em>(Ajustes > Privacidad)</em>. Botón de emergencia para revocar instantáneamente el acceso a ubicación y datos a cualquier tercero.</li>
+                            </ul>
+                        </div>
+                        <div class="info-card border-top-green bg-glass">
+                            <h3 class="text-success"><i class="fab fa-android"></i> Protocolo Android</h3>
+                            <ul class="clean-list mt-1">
+                                <li><strong>Gestor de Permisos:</strong> <em>(Ajustes > Privacidad)</em>. Auditar y revocar accesos en segundo plano de aplicaciones a la cámara y micrófono del dispositivo.</li>
+                                <li><strong>Encontrar mi dispositivo:</strong> Activarlo en opciones de Google para asegurar el rastreo o formateo remoto. Activar <em>Play Protect</em> para evitar software malicioso.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="blindaje">
+                <div class="slide-content">
+                    <h2 class="section-title"><i class="fas fa-tools text-cyan"></i> Contención Anti-Filtración</h2>
+                    <p class="body-text">Tomen una fotografía de esta diapositiva. Si alguna vez enfrentan amenazas de difusión de material íntimo, ingresen inmediatamente a estas plataformas desde su celular. El sistema generará una "huella matemática" (Hash) para <strong>bloquear las imágenes en redes sociales ANTES de que sean publicadas</strong>. Las fotografías nunca se suben a internet.</p>
+                    
+                    <div class="grid-2 mt-2">
+                        <div class="info-card bg-glass text-center border-top-purple">
+                            <i class="fas fa-user-graduate text-purple floating-anim" style="font-size: 3.5rem; margin-bottom: 1rem;"></i>
+                            <h3 class="text-purple">Take It Down (NCMEC)</h3>
+                            <p class="body-text mt-1">Plataforma oficial desarrollada por el Centro Nacional para Niños Desaparecidos y Explotados. <strong>Exclusiva y diseñada para menores de 18 años.</strong></p>
+                            <div class="tag mt-2" style="background: rgba(178,0,255,0.2); border-color: var(--neon-purple); color: #fff; font-size: 1.1rem; padding: 0.8rem 1.5rem;">TakeItDown.ncmec.org</div>
+                        </div>
+                        <div class="info-card bg-glass text-center border-top-cyan">
+                            <i class="fas fa-user-shield text-cyan floating-anim" style="font-size: 3.5rem; margin-bottom: 1rem;"></i>
+                            <h3 class="text-cyan">StopNCII.org</h3>
+                            <p class="body-text mt-1">Herramienta global de protección desarrollada en colaboración con Meta y TikTok, dirigida a <strong>mayores de 18 años</strong>.</p>
+                            <div class="tag mt-2" style="background: rgba(0,229,255,0.2); border-color: var(--neon-cyan); color: #fff; font-size: 1.1rem; padding: 0.8rem 1.5rem;">StopNCII.org</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="blindaje">
+                <div class="slide-content">
+                    <div class="module-tag green neon-pulse" style="background: rgba(0, 255, 157, 0.1); color: var(--neon-green); border-color: var(--neon-green);">Verificación Final</div>
+                    <h2 class="section-title"><i class="fas fa-check-square text-success floating-anim"></i> Checklist de Seguridad Personal</h2>
+                    <p class="body-text">Confirmemos que hemos implementado las medidas de seguridad. El presentador marcará los protocolos conforme la sala confirme su realización en los dispositivos.</p>
+                    
+                    <div class="checklist-container mt-2">
+                        <label class="check-item">
+                            <input type="checkbox" onclick="updateChecklist()">
+                            <span class="checkmark"></span>
+                            <div class="check-text">
+                                <strong>1. Verificación en Dos Pasos (2FA) configurada en mensajería.</strong>
+                                <span>PIN de seguridad establecido en WhatsApp para evitar robo de línea.</span>
+                            </div>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" onclick="updateChecklist()">
+                            <span class="checkmark"></span>
+                            <div class="check-text">
+                                <strong>2. Perfiles de Redes Sociales establecidos como Privados.</strong>
+                                <span>Acceso restringido únicamente a conocidos físicos en Instagram y TikTok.</span>
+                            </div>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" onclick="updateChecklist()">
+                            <span class="checkmark"></span>
+                            <div class="check-text">
+                                <strong>3. Ocultamiento de Geolocalización y Rutinas.</strong>
+                                <span>Snap Map en Modo Fantasma y permisos de ubicación precisa denegados.</span>
+                            </div>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" onclick="updateChecklist()">
+                            <span class="checkmark"></span>
+                            <div class="check-text">
+                                <strong>4. Sistema de Borrado Remoto Activado.</strong>
+                                <span>Funciones de localización y formateo a distancia encendidas en el dispositivo.</span>
+                            </div>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" onclick="updateChecklist()">
+                            <span class="checkmark"></span>
+                            <div class="check-text">
+                                <strong>5. Asimilación de No Compartir Material Ajeno.</strong>
+                                <span>Compromiso de no fungir como cómplices en la difusión de agresiones o contenido privado.</span>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="progress-bar-container mt-3">
+                        <div class="progress-fill" id="checklist-progress" style="background: var(--neon-green); width: 0%; box-shadow: 0 0 15px var(--neon-green);"></div>
+                    </div>
+                    <p class="text-center mt-1 text-cyan font-weight-bold" id="checklist-status" style="font-size: 1.3rem;">0/5 Protocolos de Seguridad Activos</p>
+                </div>
+            </section>
+
+            <section class="slide" data-section="emergencia">
+                <div class="slide-content">
+                    <div class="module-tag red">Gestión de Crisis</div>
+                    <h2 class="section-title">Primeros Auxilios (Minuto Cero)</h2>
+                    <p class="body-text">Acciones inmediatas en caso de detectar agresiones, extorsión o ciberacoso hacia ustedes o un compañero.</p>
+                    
+                    <div class="steps-container mt-2">
+                        <div class="step-row bg-glass">
+                            <div class="step-circle border-cyan">1</div>
+                            <div>
+                                <h4 class="text-white" style="font-size: 1.3rem; margin-bottom: 0.3rem;">Contención y Alerta (Romper el Silencio)</h4>
+                                <p class="body-text">Informar inmediatamente a un tutor, profesor o familiar. El aislamiento beneficia al agresor; la víctima jamás es responsable del ataque.</p>
+                            </div>
+                        </div>
+                        <div class="step-row bg-glass">
+                            <div class="step-circle border-pink">2</div>
+                            <div>
+                                <h4 class="text-white" style="font-size: 1.3rem; margin-bottom: 0.3rem;">Acopio de Evidencia Digital</h4>
+                                <p class="body-text"><strong>No eliminar las conversaciones.</strong> Realizar capturas de pantalla de los mensajes, perfiles y guardar las URLs exactas de los agresores.</p>
+                            </div>
+                        </div>
+                        <div class="step-row bg-glass">
+                            <div class="step-circle border-purple">3</div>
+                            <div>
+                                <h4 class="text-white" style="font-size: 1.3rem; margin-bottom: 0.3rem;">Bloqueo Táctico</h4>
+                                <p class="body-text">Cesar toda comunicación. No discutir ni negociar. Bloquear al agresor en todas las plataformas para cortar la vía de hostigamiento.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="emergencia">
+                <div class="slide-content text-center">
+                    <h2 class="section-title">Rutas de Apoyo y Denuncia Institucional</h2>
+                    <p class="body-text mx-auto" style="max-width: 800px;">Tomen una fotografía de esta información. Cuentan con el respaldo de la UNAM y de las autoridades de seguridad. Las leyes y reglamentos existen y se aplican rigurosamente.</p>
+                    
+                    <div class="grid-2 mt-3 text-left">
+                        <div class="contact-card border-left-cyan">
+                            <h4><i class="fas fa-university text-cyan"></i> Oficina Jurídica CCH Vallejo</h4>
+                            <p class="body-text mt-1" style="font-size: 1rem;">Si el agresor es alumno de la UNAM, acudan con evidencias. El reglamento castiga severamente la violencia digital, llegando a la expulsión definitiva.</p>
+                        </div>
+                        <div class="contact-card border-left-pink">
+                            <h4><i class="fas fa-shield-alt text-pink"></i> Guardia Nacional (Cibernética)</h4>
+                            <div class="phone">088</div>
+                            <p class="body-text" style="font-size: 1rem;">Atención nacional 24/7 para delitos federales graves (Grooming, Extorsión). Contacto en X: @CNAC_GN.</p>
+                        </div>
+                        <div class="contact-card border-left-purple">
+                            <h4><i class="fas fa-laptop-code text-purple"></i> Policía Cibernética CDMX</h4>
+                            <div class="phone" style="font-size: 1.5rem;">55 5242 5100 ext. 5086</div>
+                            <p class="body-text" style="font-size: 1rem;">Reporte de perfiles falsos y fraude local. Correo: policia.cibernetica@ssc.cdmx.gob.mx</p>
+                        </div>
+                        <div class="contact-card border-left-red">
+                            <h4><i class="fas fa-heartbeat text-red"></i> Consejo Ciudadano CDMX</h4>
+                            <div class="phone">55 5533 5533</div>
+                            <p class="body-text" style="font-size: 1rem;">Línea de seguridad y WhatsApp. Apoyo psicológico y legal gratuito especializado en jóvenes.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="emergencia">
+                <div class="slide-content text-center">
+                    <i class="fas fa-shield-cat text-cyan glow-icon mb-1 pulse-fast" style="font-size: 6rem;"></i>
+                    <h1 class="hero-title">El Poder es Suyo</h1>
+                    <p class="body-text mt-2 mx-auto" style="max-width: 800px; font-size: 1.3rem;">La tecnología es una herramienta extraordinaria si la dominamos. Implementen las configuraciones de seguridad, protejan sus datos, no participen en agresiones hacia otros y, sobre todo, <strong>nunca guarden silencio ante una amenaza</strong>. Cuentan con el respaldo de sus profesores, su familia y la ley.</p>
+                    <div class="module-tag cyan mt-3" style="font-size: 1.5rem; padding: 1.2rem 2.5rem; font-weight: 800;">Comunidad CCH Vallejo Unida</div>
+                </div>
+            </section>
+
+            <section class="slide" data-section="emergencia">
+                <div class="slide-content">
+                    <h2 class="section-title"><i class="fas fa-book text-cyan"></i> Respaldo Institucional y Bibliográfico</h2>
+                    <div class="info-card bg-glass mt-2">
+                        <ul class="biblio-list">
+                            <li>Secretaría de Prevención y Apoyo a la Movilidad y Seguridad Universitaria (SPAMSU). Coordinación de Educación en Prevención y Seguridad. "Riesgos en el entorno digital". Universidad Nacional Autónoma de México (2026).</li>
+                            <li>Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (México). Marco legal de responsabilidad para menores.</li>
+                            <li>Congreso de la Unión (México). Reformas al Código Penal Federal en materia de Violencia Digital (Ley Olimpia).</li>
+                            <li>National Center for Missing & Exploited Children (NCMEC). Protocolos de la plataforma <em>TakeItDown.ncmec.org</em>.</li>
+                            <li>Stop Non-Consensual Intimate Image Abuse (StopNCII.org). Criptografía Hash y prevención global.</li>
+                            <li>Secretaría de Seguridad Ciudadana de la Ciudad de México. Protocolos Oficiales de la Policía Cibernética.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="modal-doxing" class="modal-overlay hidden">
+        <div class="modal-content border-top-cyan bg-glass">
+            <span class="close-modal" onclick="closeModal('modal-doxing')"><i class="fas fa-times"></i></span>
+            <h2 class="text-cyan"><i class="fas fa-id-badge"></i> Expediente Táctico: Doxing</h2>
+            <p class="body-text mt-1">Procedimiento malicioso que consiste en recopilar y difundir información privada, identificable o íntima de una persona (nombre completo, dirección residencial, número celular, rutas escolares o datos familiares) en foros o redes públicas, con el objetivo explícito de incitar a terceros a acosarla, amenazarla o dañarla en el mundo físico.</p>
+        </div>
+    </div>
+
+    <div id="modal-fraping" class="modal-overlay hidden">
+        <div class="modal-content border-top-pink bg-glass">
+            <span class="close-modal" onclick="closeModal('modal-fraping')"><i class="fas fa-times"></i></span>
+            <h2 class="text-pink"><i class="fas fa-mask"></i> Expediente Táctico: Fraping</h2>
+            <p class="body-text mt-1">Acción de vulnerar o aprovechar el acceso a las cuentas de redes sociales de otra persona (frecuentemente utilizando sesiones que quedaron abiertas en computadoras compartidas o mediante el robo de contraseñas débiles) para suplantar su identidad. El agresor realiza publicaciones denigrantes o envía mensajes hostiles para destruir la reputación del titular de la cuenta.</p>
+        </div>
+    </div>
+
+    <div id="modal-exclusion" class="modal-overlay hidden">
+        <div class="modal-content border-top-purple bg-glass">
+            <span class="close-modal" onclick="closeModal('modal-exclusion')"><i class="fas fa-times"></i></span>
+            <h2 class="text-purple"><i class="fas fa-user-slash"></i> Expediente Táctico: Exclusión Digital</h2>
+            <p class="body-text mt-1">Mecanismo de abuso psicológico donde un colectivo aísla, ignora o expulsa deliberadamente a una persona de los espacios virtuales de convivencia (grupos de mensajería, juegos en línea o redes sociales escolares), generando un profundo sentido de rechazo y afectación emocional en la víctima.</p>
+        </div>
+    </div>
+
+    <div id="modal-flaming" class="modal-overlay hidden">
+        <div class="modal-content border-top-orange bg-glass">
+            <span class="close-modal" onclick="closeModal('modal-flaming')"><i class="fas fa-times"></i></span>
+            <h2 class="text-orange"><i class="fas fa-fire"></i> Expediente Táctico: Flaming</h2>
+            <p class="body-text mt-1">Hostigamiento directo mediante la publicación incesante de ataques verbales, lenguaje denigrante, burlas o amenazas dirigidas a las cuentas de una persona específica. Con frecuencia, involucra la participación coordinada de un grupo para saturar a la víctima con mensajes de odio continuo.</p>
+        </div>
+    </div>
+
+    <div class="floating-nav">
+        <button class="nav-btn" id="prevBtn" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+        <button class="nav-btn" id="nextBtn" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
